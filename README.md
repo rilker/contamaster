@@ -35,6 +35,10 @@
 2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** → **Executar assim mesmo**. O aviso aparece porque o programa ainda não tem assinatura digital.
 3. Clique em **Instalar** e depois em **Concluir**.
 
+🔄 **Atualização automática:** instalando pelo instalador, as próximas versões chegam sozinhas. O programa só instala uma atualização assinada pelo autor.
+
+<sub>Para conferir o arquivo (SHA-256): `86cd086d4a7df48b7c0a61884162701c67495ba2fc0d92f7378b144f31f93390`</sub>
+
 ---
 
 ## ✨ O que ele faz
